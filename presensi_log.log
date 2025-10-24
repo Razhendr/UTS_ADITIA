@@ -1,0 +1,10 @@
+2025-10-15 10:14:54,727 - INFO - --- Proses rekapitulasi presensi dimulai ---
+2025-10-15 10:14:54,728 - INFO - Folder 'data' berhasil dibuat.
+2025-10-15 10:14:54,730 - INFO - File 'data\presensi.csv' berhasil ditulis dengan 5 baris data.
+2025-10-15 10:14:54,732 - INFO - Ringkasan statistik berhasil disimpan ke 'data\ringkasan.json'.
+2025-10-15 10:14:54,732 - INFO - --- Proses rekapitulasi presensi selesai dan SUKSES ---
+2025-10-15 10:16:05,795 - INFO - --- Proses rekapitulasi presensi dimulai ---
+2025-10-15 10:16:05,796 - INFO - Folder 'data' sudah ada, melanjutkan.
+2025-10-15 10:16:05,797 - INFO - File 'data\presensi.csv' berhasil ditulis dengan 5 baris data.
+2025-10-15 10:16:05,799 - INFO - Ringkasan statistik berhasil disimpan ke 'data\ringkasan.json'.
+2025-10-15 10:16:05,800 - INFO - --- Proses rekapitulasi presensi selesai dan SUKSES ---
